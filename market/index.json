@@ -1,0 +1,69 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH community plugins",
+    "ru": "Плагины сообщества DSH",
+    "zh": "DSH 社区插件"
+  },
+  "description": {
+    "en": "Small, focused plugins for DeepSeek Harness that are not part of the official catalog.",
+    "ru": "Небольшие плагины для DeepSeek Harness, которых нет в официальном каталоге.",
+    "zh": "DeepSeek Harness 的非官方小型插件。"
+  },
+  "metadata": {
+    "categories": {
+      "account": {
+        "title": {
+          "en": "Account",
+          "ru": "Аккаунт",
+          "zh": "账户"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-balance-converter",
+      "title": {
+        "en": "Balance converter",
+        "ru": "Баланс с конвертацией",
+        "zh": "余额换算"
+      },
+      "repository": {
+        "url": "https://github.com/MRwoof80/dsh-balance-converter"
+      },
+      "description": {
+        "en": "Shows the DeepSeek account balance in the session header and converts it into a chosen currency.",
+        "ru": "Показывает баланс аккаунта DeepSeek в шапке сессии и пересчитывает его в выбранную валюту: общий итог по кошелькам, 37 валют, свой курс.",
+        "zh": "在会话标题栏显示 DeepSeek 账户余额，并按所选货币换算：多钱包合计、37 种货币、自定义汇率。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cmVjdCB4PSI0IiB5PSI5LjUiIHdpZHRoPSIyOCIgaGVpZ2h0PSIyMSIgcng9IjUuNSIgZmlsbD0iIzNEN0RENiIvPgogIDxwYXRoIGQ9Ik00IDE1LjFjMC0zLjA5IDIuNDEtNS42IDUuNS01LjZoMTdjMy4wOSAwIDUuNSAyLjUxIDUuNSA1LjZ2MS4zSDR2LTEuM1oiIGZpbGw9IiMyQjVGQTgiLz4KICA8cGF0aCBkPSJNMTEgMjAuMmg5LjZNMTguMSAxNy43bDIuNSAyLjUtMi41IDIuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjdGQUZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yNSAyNS44aC05LjZNMTcuOSAyMy4zbC0yLjUgMi41IDIuNSAyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0YyQjIzQSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==",
+      "metadata": {
+        "category": "account",
+        "keywords": [
+          "balance",
+          "currency",
+          "converter",
+          "account",
+          "header"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796510247,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}

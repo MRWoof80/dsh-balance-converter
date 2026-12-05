@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Balance chip",
+    "description": "Shows your DeepSeek account balance in the session header, next to the More menu, and converts it into the currency you choose.",
+    "detail": "docs/DETAIL.md"
+  }
+}

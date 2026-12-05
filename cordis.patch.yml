@@ -1,0 +1,3 @@
+- insert:
+    - id: balance-converter
+      name: 'dsh-balance-converter'
